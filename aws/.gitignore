@@ -1,0 +1,5 @@
+# Local SAM builds and validation artifacts
+.aws-sam/
+.validation/
+__pycache__/
+*.pyc
